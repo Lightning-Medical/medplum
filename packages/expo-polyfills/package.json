@@ -63,7 +63,7 @@
   },
   "peerDependencies": {
     "@medplum/core": "3.1.10",
-    "expo": "*",
+    "expo": "^58.1.1",
     "expo-crypto": "*",
     "expo-secure-store": "*",
     "expo-standard-web-crypto": "*",
